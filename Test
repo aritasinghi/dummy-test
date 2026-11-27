@@ -1,0 +1,6 @@
+Fix the Distribution Categories dialog:
+1. Predefined: change 100001-5000000 to 100001-500000, and the last bucket to start at 500001, displayed as "500001-". If the backend needs an upper limit (999999999999), keep it in the data only. Show the buckets in two rows.
+2. Custom: after the user-added buckets, show an automatic bucket "(last To + 1)-" in the greenish Figma style, with no X. Update it on add and delete, and remove it on Deselect all.
+3. Disable "Add to selection" unless To is a whole number >= From.
+4. Keep From read-only. Allow max 15 buckets, including the automatic one.
+Update the unit tests.
